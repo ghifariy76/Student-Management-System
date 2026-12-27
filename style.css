@@ -1,0 +1,54 @@
+:root {
+  --primary: #1847ad;
+  --secondary: #9ac3f6;
+  --background: #F8FAFC;
+  --card: #FFFFFF;
+  --text: #1E293B;
+  --text-secondary: #64748B;
+  --danger: #EF4444;
+  --success: #22C55E;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    height: 65px;
+    width: 100%;
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 20px;
+    background-color: var(--primary);
+}
+nav .nav-title{
+    margin-left: 30px;
+    display: flex;
+    align-items: center;
+    color: #FFFFFF;
+    gap: 10px;
+}
+
+nav .nav-element{
+    margin-right: 30px;
+}
+.nav-element button{
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: none;
+    background-color: var(--secondary);
+}
+
+
+/* herosection */
+
+#heroSection{
+    background-color: var(--secondary);
+    height: 100vh;
+    width:100% ;
+}
+.head-section{
+    
+}
