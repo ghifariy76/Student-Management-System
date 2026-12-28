@@ -1,54 +1,87 @@
 :root {
   --primary: #1847ad;
   --secondary: #9ac3f6;
-  --background: #F8FAFC;
-  --card: #FFFFFF;
-  --text: #1E293B;
-  --text-secondary: #64748B;
-  --danger: #EF4444;
-  --success: #22C55E;
+  --background: #f8fafc;
+  --card: #ffffff;
+  --text: #1e293b;
+  --text-secondary: #64748b;
+  --danger: #ef4444;
+  --success: #22c55e;
 }
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-nav{
-    height: 65px;
-    width: 100%;
-    position: fixed;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 25px 20px;
-    background-color: var(--primary);
+nav {
+  height: 65px;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 20px;
+  background-color: var(--primary);
 }
-nav .nav-title{
-    margin-left: 30px;
-    display: flex;
-    align-items: center;
-    color: #FFFFFF;
-    gap: 10px;
-}
-
-nav .nav-element{
-    margin-right: 30px;
-}
-.nav-element button{
-    padding: 5px 10px;
-    border-radius: 5px;
-    border: none;
-    background-color: var(--secondary);
+nav .nav-title {
+  margin-left: 30px;
+  display: flex;
+  align-items: center;
+  color: #ffffff;
+  gap: 10px;
 }
 
-
-/* herosection */
-
-#heroSection{
-    background-color: var(--secondary);
-    height: 100vh;
-    width:100% ;
+nav .nav-element {
+  margin-right: 30px;
 }
-.head-section{
-    
+.nav-element button {
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: none;
+  background-color: var(--secondary);
 }
+
+/* main */
+
+main {
+  background-color: var(--secondary);
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  font-family: poppins;
+}
+main .container {
+  background-color: var(--card);
+  width: 650px;
+  height: 600px;
+  margin-top: 8rem;
+  display: flex;
+  gap: 20px;
+  border-radius: 8px;
+}
+header{
+  display: flex;
+  height: 100px;
+  width: 100%;
+  align-items: center;
+  margin:10px 0px  ;
+}
+main .wraper-header {
+  line-height: 15px;
+}
+main .wraper-header p {
+  color: var(--text-secondary);
+}
+.icon-header{
+  margin:0px 10px 0px 25px;
+  background-color: var(--primary);
+  padding: 10px 13px;
+  border-radius: 10px;
+}
+.icon-header span{
+  font-size: 40px;
+}
+
+
