@@ -1,7 +1,7 @@
 :root {
   --primary: #1847ad;
   --secondary: #9ac3f6;
-  --background: #f8fafc;
+  --background: #f8fafcad;
   --card: #ffffff;
   --text: #1e293b;
   --text-secondary: #64748b;
@@ -21,15 +21,18 @@ nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 25px 20px;
+  padding: 0px 36px;
   background-color: var(--primary);
 }
 nav .nav-title {
-  margin-left: 30px;
+  margin-left: 25px;
   display: flex;
-  align-items: center;
   color: #ffffff;
   gap: 10px;
+  font-size: 30px;
+}
+.nav-title span {
+  font-size: 30px;
 }
 
 nav .nav-element {
@@ -50,38 +53,118 @@ main {
   width: 100%;
   display: flex;
   justify-content: center;
-  font-family: poppins;
+  font-family: poppins, Arial, Helvetica;
 }
 main .container {
-  background-color: var(--card);
-  width: 650px;
+  background-color: var(--background);
   height: 600px;
-  margin-top: 8rem;
   display: flex;
   gap: 20px;
   border-radius: 8px;
+  flex-direction: column;
+  padding: 0px 25px;
+  margin-top: 8rem;
 }
-header{
+/* header */
+header {
   display: flex;
   height: 100px;
   width: 100%;
   align-items: center;
-  margin:10px 0px  ;
+  margin-top: 32px;
+  gap: 15px;
 }
 main .wraper-header {
-  line-height: 15px;
+  line-height: 25px;
 }
 main .wraper-header p {
   color: var(--text-secondary);
 }
-.icon-header{
-  margin:0px 10px 0px 25px;
-  background-color: var(--primary);
+.icon-header {
+  background-color: #9ac3f6;
   padding: 10px 13px;
   border-radius: 10px;
 }
-.icon-header span{
+.icon-header span {
   font-size: 40px;
 }
+/* card add */
+.card-add {
+  border: 1px solid;
+  background-color: var(--card);
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  border-radius: 10px;
+}
+.card-add .title {
+  display: flex;
+  margin: 20px 20px 15px;
+  gap: 5px;
+}
+.card-add .title span {
+  color: #1847ad;
+}
+.card-add .form {
+  display: flex;
+  gap: 20px;
+  width: auto;
+  padding: 0px 35px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+  align-items: flex-end;
+}
+.card-add .form button {
+  height: 30px;
+  width: auto;
+  padding: 0px 10px;
+  border-radius: 5px;
+  border: none;
+  background-color: var(--secondary);
+}
+.card-add .form button:hover {
+  cursor: pointer;
+  background-color: rgb(180, 178, 178);
+}
+.card-add .add-element {
+  display: flex;
+  flex-direction: column;
+}
 
-
+.card-add .form .add-element input {
+  width: auto;
+  height: 30px;
+  border: 1px solid var(--text-secondary);
+  border-radius: 10px;
+}
+/* tablet */
+@media (max-width: 768px) {
+  nav .nav-title {
+    font-size: 25px;
+  }
+  nav {
+    padding: 0;
+    margin-left: 0px;
+  }
+  .card-add .form {
+    display: flex;
+    gap: 13px;
+    width: auto;
+    padding: 0px 15px;
+    flex-wrap: wrap;
+  }
+}
+/* HP */
+@media (max-width: 450px) {
+  nav .nav-title {
+    font-size: 18px;
+  }
+  .card-add .form {
+    gap: 13px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+ main .container{
+  gap: 30px;
+ }
+}
