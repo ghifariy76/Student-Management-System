@@ -137,6 +137,39 @@ main .wraper-header p {
   border: 1px solid var(--text-secondary);
   border-radius: 10px;
 }
+/* search bar and jumlah murid */
+#input-container {
+  position: relative;
+  width: 260px;
+  /* background: #000; */
+}
+#input-container input {
+  width: 100%;
+  padding: 12px 0px 10px 40px;
+  border-radius: 10px;
+  border: 1px solid gray;
+  box-sizing: border-box;
+}
+#input-container span {
+  position: absolute;
+  top: 8px;
+  margin-left: 10px;
+  color: var(--primary);
+}
+.wraper-searchBar{
+  display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between; 
+}
+.wraper-searchBar .jumlah-siswa{
+  display: flex;
+  align-items: center;
+  background-color:#75a5e0;
+  padding: 5px 15px 5px 5px;
+  gap: 10px;
+  border-radius: 5px;
+  font-weight: 500;
+}
 /* tablet */
 @media (max-width: 768px) {
   nav .nav-title {
@@ -164,7 +197,21 @@ main .wraper-header p {
     flex-direction: column;
     align-items: stretch;
   }
- main .container{
-  gap: 30px;
- }
+  main .container {
+    gap: 30px;
+  }
+  .wraper-searchBar{
+    flex-wrap: wrap-reverse;
+     /* background-color: #75a5e0; */
+    /* gap: 20px; */
+    border-radius: 5px;
+    font-weight: 500;
+    font-size: 13px;
+  }
+  #input-container{
+    width: 150px;
+}
+ #searchName::placeholder {
+        opacity: 0;
+    }
 }
